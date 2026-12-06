@@ -1,0 +1,312 @@
+.conf-page {
+  --green: #0f2a1d;
+  --green-2: #1c4a33;
+  --cream: #fbf3e4;
+  --gold: #e9b44c;
+  --tomato: #e4572e;
+
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 16px;
+  background: radial-gradient(circle at 80% 20%, var(--green-2) 0%, var(--green) 65%);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.conf-card {
+  width: 100%;
+  max-width: 560px;
+  padding: 36px 30px;
+  background: var(--cream);
+  border-radius: 24px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+.conf-card h1 {
+  margin: 14px 0 6px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 2rem;
+  color: var(--green);
+}
+
+.conf-card h2 {
+  margin: 26px 0 10px;
+  font-size: 1rem;
+  color: var(--green);
+  text-align: left;
+}
+
+.conf-sub {
+  margin: 0 0 16px;
+  color: #5d574b;
+  line-height: 1.5;
+}
+
+/* Icône de validation animée */
+.conf-check {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto;
+}
+
+.conf-check svg {
+  width: 100%;
+  height: 100%;
+}
+
+.conf-check circle {
+  fill: #e8f5e9;
+  stroke: #2f8a3c;
+  stroke-width: 3;
+  stroke-dasharray: 151;
+  stroke-dashoffset: 151;
+  animation: conf-draw 0.6s ease forwards;
+}
+
+.conf-check path {
+  fill: none;
+  stroke: #2f8a3c;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 40;
+  stroke-dashoffset: 40;
+  animation: conf-draw 0.4s ease 0.5s forwards;
+}
+
+@keyframes conf-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.conf-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  background: #fff;
+  border: 1px dashed var(--gold);
+  border-radius: 12px;
+  font-size: 0.9rem;
+  color: #5d574b;
+}
+
+.conf-meta strong {
+  color: var(--tomato);
+}
+
+/* Récapitulatif */
+.conf-recap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  padding: 18px;
+  background: #fff;
+  border-radius: 16px;
+  text-align: left;
+}
+
+.conf-pizza {
+  flex: 0 0 120px;
+  filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.25));
+}
+
+.conf-recap dl {
+  flex: 1;
+  margin: 0;
+}
+
+.conf-recap dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid #efe7d6;
+}
+
+.conf-recap dt {
+  color: #8a8372;
+}
+
+.conf-recap dd {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+  color: #1d1d1b;
+}
+
+.conf-recap .conf-total {
+  border-bottom: none;
+  padding-top: 10px;
+}
+
+.conf-recap .conf-total dd {
+  font-size: 1.3rem;
+  color: var(--tomato);
+}
+
+/* Mode de réception */
+.conf-modes {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.conf-mode {
+  flex: 1;
+  padding: 10px 14px;
+  border: 2px solid #e4dccb;
+  border-radius: 12px;
+  background: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.conf-mode:hover {
+  border-color: var(--gold);
+}
+
+.conf-mode.active {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--cream);
+}
+
+.conf-info {
+  margin: 10px 0 0;
+  font-size: 0.9rem;
+  color: #5d574b;
+  text-align: left;
+}
+
+/* Suivi */
+.conf-status {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.conf-status li {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: #8a8372;
+}
+
+.conf-status .dot {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e4dccb;
+  color: #fff;
+  font-weight: 700;
+}
+
+.conf-status .done {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.conf-status .done .dot {
+  background: #2f8a3c;
+}
+
+/* Boutons */
+.conf-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.conf-btn {
+  flex: 1;
+  padding: 12px 20px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.15s, background 0.2s;
+}
+
+.conf-btn:hover {
+  transform: translateY(-2px);
+}
+
+.conf-btn-gold {
+  background: var(--gold);
+  color: var(--green);
+}
+
+.conf-btn-gold:hover {
+  background: #f3c76d;
+}
+
+.conf-btn-ghost {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.conf-btn-ghost:hover {
+  background: var(--green);
+  color: var(--cream);
+}
+
+.conf-empty {
+  padding: 50px 30px;
+}
+
+.conf-empty .conf-btn {
+  display: inline-block;
+  margin-top: 16px;
+}
+
+@media (max-width: 520px) {
+  .conf-recap {
+    flex-direction: column;
+  }
+
+  .conf-pizza {
+    flex-basis: auto;
+    width: 130px;
+  }
+
+  .conf-recap dl {
+    width: 100%;
+  }
+}
+
+/* Total de la commande (plusieurs pizzas) */
+.conf-grand-total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 2px dashed #e4dccb;
+}
+
+.conf-grand-total span {
+  color: #6b655a;
+}
+
+.conf-grand-total strong {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.8rem;
+  color: var(--tomato);
+}
