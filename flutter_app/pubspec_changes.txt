@@ -1,0 +1,5 @@
+Dans pubspec.yaml, sous "dependencies:", ajouter (a cote de http) :
+
+  shared_preferences: ^2.3.2
+
+puis : flutter pub get
